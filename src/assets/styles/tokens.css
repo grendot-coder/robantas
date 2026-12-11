@@ -1,0 +1,36 @@
+/*
+ * Brantas Robotics (Tim Neko & Tim Leko): Design System Tokens
+ * Chassis Crimson + Signal Gold Livery (WCAG-verified)
+ * - Primary: #9E0B1A (8.34:1 AAA with #FFFFFF, 5.35:1 AA with #FFC72C)
+ * - Primary Dark: #7A0813 (11.08:1 AAA with #FFFFFF)
+ * - Secondary Accent: #FFC72C (11.81:1 AAA with #141414, 5.35:1 AA with #9E0B1A)
+ * - Carbon Stage: #0F0E0E
+ * - Reading Surface: #FFFFFF / #F6F7F9 with #141414 / #404650 ink
+ */
+
+:root {
+  --color-primary: #9e0b1a;
+  --color-primary-dark: #7a0813;
+  --color-secondary: #ffc72c;
+  --color-secondary-hover: #e5b01f;
+  --color-carbon: #0f0e0e;
+
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f6f7f9;
+  --color-ink: #141414;
+  --color-ink-muted: #404650;
+  --color-ink-inverse: #ffffff;
+
+  --color-border-light: rgba(255, 255, 255, 0.24);
+  --color-border-dark: rgba(20, 20, 20, 0.16);
+
+  --font-display: 'Sofia Sans Extra Condensed', Arial, sans-serif;
+  --font-brush: 'Sedgwick Ave Display', cursive;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  --text-hero: clamp(4rem, 11.5vw, 9.5rem);
+  --text-section: clamp(3.25rem, 8.5vw, 7rem);
+
+  --space-section: clamp(4rem, 7vw, 6.5rem);
+  --space-container: clamp(1.25rem, 4vw, 3.5rem);
+}
